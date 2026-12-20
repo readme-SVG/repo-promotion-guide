@@ -302,6 +302,7 @@ Twitter/X remains the primary social network for developers.
 | [Repography](https://repography.com) | Generates visual activity cards for your README |
 | [TLDR pages](https://tldr.sh) | If your project is a CLI tool, submit a tldr page |
 | [Terminal Trove](https://terminaltrove.com) | Directory of CLI/TUI tools |
+| [TheOpenSourceDir](https://theopensourcedir.com) | Directory of open-source projects, sorted by what they are used for. Free to list |
 | [Toolbox for Startups](https://www.toolbox.co) | Tool catalog for developers and founders |
 | [Futurepedia](https://www.futurepedia.io) | AI tools directory (for AI projects) |
 | [There's An AI For That](https://theresanaiforthat.com) | AI tools aggregator |
