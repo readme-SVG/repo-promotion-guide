@@ -236,6 +236,7 @@ Reddit — одна из лучших площадок для продвижен
 |---|---|
 | [LibHunt](https://www.libhunt.com) | Каталог библиотек, можно добавить проект |
 | [AlternativeTo](https://alternativeto.net) | Добавь как альтернативу существующим инструментам |
+| [Altworthy](https://altworthy.com/submit) | Бесплатно добавь свой аналог сервиса Google или другой крупной ИТ-компании, подтвердив права на домен |
 | [SourceForge](https://sourceforge.net) | Старый, но с трафиком |
 | [Slant](https://www.slant.co) | Q&A формат, добавь как опцию |
 | [ToolFinder](https://toolfinder.co) | Каталог инструментов |
