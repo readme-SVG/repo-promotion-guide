@@ -294,6 +294,7 @@ Twitter/X remains the primary social network for developers.
 |---|---|
 | [LibHunt](https://www.libhunt.com) | Library catalog — you can submit your project |
 | [AlternativeTo](https://alternativeto.net) | Add your tool as an alternative to known software |
+| [Altworthy](https://altworthy.com/submit) | List your alternative to a Big Tech app for free after verifying your domain |
 | [SourceForge](https://sourceforge.net) | Old but still has significant traffic |
 | [Slant](https://www.slant.co) | Q&A format — add as an option to relevant questions |
 | [Openbase](https://openbase.com) | Open-source package catalog with reviews |
