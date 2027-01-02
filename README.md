@@ -260,8 +260,11 @@ Twitter/X remains the primary social network for developers.
 
 - Find `awesome-[your-topic]` lists on GitHub and **submit a Pull Request**.
 - Examples: [awesome-python](https://github.com/vinta/awesome-python), [awesome-rust](https://github.com/rust-unofficial/awesome-rust), [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted).
-- Being listed here is a **permanent, passive source of traffic and stars**.
+- **Check that the list still adds other people's projects** before you write an entry. Open its closed pull requests and look for new entries merged in the last month.
+- If you find none, see how the newest entries got in. Some lists take issues, and some maintainers close the pull request and add the entry themselves.
+- Being listed here can bring visitors and stars.
 - Make sure your PR follows the list's contribution guidelines exactly.
+- After you submit, leave the PR open and try the next list. In [57 submissions for one product](https://getlinkbunny.com/articles/saas-github-lists), 23 were added by December 30, 2026. 20 of those took 7 days or less, and the slowest took 17.
 
 ### GitHub Trending
 
